@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #f4faf8;
+    color: #2c3e3a;
+    margin: 40px;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #1a5c48;
+    font-size: 2em;
+}
+
+h2 {
+    color: #23856c;
+    font-size: 1.3em;
+    margin-top: 24px;
+}
+
+p {
+    font-size: 1em;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+
+ol li {
+    line-height: 2;
+}
+
+button {
+    color: white;
+    background-color: #2e6fa3;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    margin: 6px 8px 6px 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4f76;
+}
+
+img {
+    max-width: 100%;
+    margin: 16px 0;
+    border-radius: 8px;
+}
